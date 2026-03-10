@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MyMovie.Common/MyMovie.Common.csproj" />
+  <Project Path="MyMovie.DataAccess/MyMovie.DataAccess.csproj" />
+  <Project Path="MyMovie.Services/MyMovie.Services.csproj" />
+  <Project Path="MyMovie.Tests/MyMovie.Tests.csproj" />
+  <Project Path="MyMovie.UI/MyMovie.UI.csproj" />
+</Solution>
